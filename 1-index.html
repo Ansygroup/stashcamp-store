@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stash Camp: AI skill packs and spreadsheet templates</title>
+<meta name="description" content="Skill packs for Claude Code and Codex (stickman film and web motion workflows) plus simple Excel and Google Sheets templates. Instant download.">
+<meta property="og:title" content="Stash Camp: AI skill packs and templates">
+<meta property="og:description" content="Skill packs for Claude Code and Codex, plus spreadsheet templates. Instant download.">
+<meta property="og:image" content="poster.jpg">
+<style>
+:root{--ink:#16130f;--paper:#f2ecdf;--card:#faf7ef;--muted:#6f675a;--acc:#a67c00;--acc-soft:#8a6800;--yel:#ffd11a;--line:#ddd3c0;--mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);
+background:var(--paper);
+background-image:linear-gradient(rgba(166,124,0,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(166,124,0,.12) 1px,transparent 1px);
+background-size:44px 44px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;letter-spacing:.02em}
+.brand b{color:var(--acc)}
+nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-size:14px}
+nav a:hover{color:var(--acc)}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 16px}
+.kicker .dot{color:var(--acc)}
+.hero .wrap{padding-top:34px;padding-bottom:56px;display:grid;gap:34px;grid-template-columns:1fr}
+.hero h1{font-size:clamp(32px,6.4vw,56px);line-height:1.05;margin:0 0 18px;letter-spacing:-.025em;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{color:var(--muted);margin:0 0 26px;max-width:540px;font-size:17px}
+.btn{display:inline-block;background:var(--yel);color:var(--ink);padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;border:1px solid var(--ink)}
+.btn:hover{background:#ecc200}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:8px}
+.btn.alt:hover{border-color:var(--acc);color:var(--acc)}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.line:hover{border-color:var(--acc);color:var(--acc)}
+.stage{position:relative}
+.stage video{width:100%;border-radius:14px;display:block;background:#000;border:1px solid var(--line)}
+.stage .cap{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:10px}
+.pilltag{position:absolute;top:-12px;right:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--ink)}
+.pilltag i{color:var(--acc);font-style:normal}
+.coords{position:absolute;font-family:var(--mono);font-size:11px;color:var(--acc-soft);opacity:.9;pointer-events:none}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.02em;font-weight:800}
+h2 em{font-style:normal;color:var(--acc)}
+.sub{color:var(--muted);margin:0 0 30px;max-width:660px}
+.grid{display:grid;gap:20px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;position:relative}
+.card img{width:100%;border-radius:8px;margin-bottom:16px;border:1px solid var(--line)}
+.card h3{margin:0 0 6px;font-size:20px;letter-spacing:-.01em}
+.card p{margin:0 0 12px;color:#453f36;font-size:15px}
+.card ul{margin:0 0 16px;padding-left:18px;color:#453f36;font-size:14px}
+.price{font-family:var(--mono);font-weight:700;font-size:15px;color:var(--acc);margin:auto 0 14px;display:inline-block;border:1px solid var(--acc);border-radius:999px;padding:5px 14px;align-self:flex-start;background:#fff}
+.tag{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:8px}
+.tag i{color:var(--acc);font-style:normal}
+.small{font-size:13px;color:var(--muted)}
+.small a{color:var(--acc);font-weight:600;text-decoration:none;border-bottom:1px solid var(--acc)}
+.limits{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.limits li{margin-bottom:8px}
+footer{padding:38px 0 64px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer .mono{font-family:var(--mono);font-size:12px}
+@media(min-width:780px){.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center}.grid.g2{grid-template-columns:1fr 1fr}.grid.g4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid.g4{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s}.card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(22,19,15,.10)}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.hero .wrap>div,.kicker{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}.hero .stage{animation-delay:.12s}.card{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}.card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.16s}.card:nth-child(4){animation-delay:.24s}.btn{transition:background .18s,transform .18s}.btn:hover{transform:translateY(-1px)}.pilltag{animation:rise .6s .3s both}}
+</style></head><body>
+
+<header><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;max-width:1080px;width:100%"><div class="brand">STASH<b>·</b>CAMP</div><nav><a href="#packs">Skill packs</a><a href="#templates">Templates</a><a href="#faq">FAQ</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<p class="kicker">Brief <i class="dot">→</i> Build <i class="dot">→</i> Ship <span class="dot">●</span></p>
+<h1>Skill packs for <em>Claude Code</em> and <em>Codex</em>.</h1>
+<p>Written workflows that guide your AI agent through a stickman film or a motion-designed website, step by step. Plus simple spreadsheet templates. Instant download.</p>
+<a class="btn" href="#packs">See the skill packs →</a><a class="btn alt" href="#templates">Templates</a>
+</div>
+<div class="stage">
+<span class="pilltag">FILM_01 <i>·</i> live demo</span>
+<video controls playsinline preload="metadata" poster="poster.jpg" src="demo-film.mp4"></video>
+<div class="cap">x:22s · y:1080p · 30fps — made by an agent running the Stickman pack</div>
+</div>
+</div></div>
+
+<section id="packs"><div class="wrap">
+<p class="kicker">PACKS_02 <span class="dot">●</span> tested before listed</p>
+<h2>AI <em>skill packs</em></h2>
+<p class="sub">Skills are written instructions your agent follows. They are not software: you install Node, FFmpeg and Python yourself. Tested on Linux with Claude Code and Codex.</p>
+<div class="grid g2">
+<div class="card"><img src="poster.jpg" alt="Stickman character on a hill with a flag, from the demo film" loading="lazy">
+<div class="tag">FILM WORKFLOW <i>· node_24</i></div><h3>Hermes Stickman Motion Studio</h3>
+<p>24 skills that take an agent from a one-line brief to a rendered 2D stickman film, with a QA report.</p>
+<ul><li>16 production roles + 8 supporting skills</li><li>6 references, 3 templates, 3 tools</li><li>Full demo project source and the rendered film</li><li>One-command install for Claude Code or Codex</li></ul>
+<div class="price">$7</div><a class="btn" href="https://payhip.com/b/yuqLZ">Buy on Payhip</a></div>
+<div class="card"><img src="web-desktop.png" alt="Demo page built with the Web Motion Studio pack" loading="lazy" style="max-height:260px;object-fit:cover;object-position:top">
+<div class="tag">WEB WORKFLOW <i>· node_11</i></div><h3>Hermes Web Motion Studio</h3>
+<p>11 skills for building a site the way a small studio does: brief, direction, wireframe, motion, build, QA.</p>
+<ul><li>6 references: motion tokens, performance budgets, anti-slop checklist</li><li>5 templates, 3 tools, demo page with desktop and mobile screenshots</li><li>One-command install for Claude Code or Codex</li></ul>
+<div class="price">$5</div><a class="btn" href="https://payhip.com/b/7Y4oP">Buy on Payhip</a></div>
+</div>
+<p class="small" style="margin-top:22px">Bundle of both packs: $10 on Payhip. <a href="https://payhip.com/b/0w69r">Get the bundle</a><br>New: 5-page quick guide (PDF): $2. <a href="https://payhip.com/b/SsGfp">Get the guide</a></p>
+</div></section>
+
+<section id="templates"><div class="wrap">
+<p class="kicker">TEMPLATES_04 <span class="dot">●</span> ready to fill</p>
+<h2>Spreadsheet and <em>prompt templates</em></h2>
+<p class="sub">Ready-to-fill files for small business owners and freelancers. Excel and Google Sheets.</p>
+<div class="grid g4">
+<div class="card"><div class="tag">SHEET <i>· xlsx</i></div><h3>Freelancer Invoice &amp; Income Tracker</h3><p>Excel / Google Sheets.</p><div class="price">$6</div><a class="btn line" href="https://payhip.com/b/Sje6D">View</a></div>
+<div class="card"><div class="tag">SHEET <i>· 90d</i></div><h3>Content Calendar, 90 Days</h3><p>Planned posts with dates, platforms and an idea bank.</p><div class="price">$6</div><a class="btn line" href="https://payhip.com/b/CoPmw">View</a></div>
+<div class="card"><div class="tag">PROMPTS <i>· 32</i></div><h3>32 AI Prompts for Small Business Owners</h3><p>Copy, paste, edit.</p><div class="price">$7</div><a class="btn line" href="https://payhip.com/b/T0pEw">View</a></div>
+<div class="card"><div class="tag">SHEET <i>· 50/30/20</i></div><h3>Simple 50/30/20 Budget Sheet</h3><p>Monthly budget in one sheet.</p><div class="price">$5</div><a class="btn line" href="https://payhip.com/b/fjz5Y">View</a></div>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+<p class="kicker">FAQ_05 <span class="dot">●</span> read first</p>
+<h2>Before you <em>buy</em></h2>
+<div class="limits"><ul>
+<li>Skill packs are instructions for Claude Code and Codex. They do not include those tools, Node, FFmpeg or Python.</li>
+<li>Stickman pack: 2D vector only, no voice by default, English text in the demo. Tested on Linux only.</li>
+<li>No results are promised. Your output depends on your agent, machine and brief.</li>
+<li>License: single seat. You can sell the films and sites you make. You cannot resell or share the packs.</li>
+<li>Digital download, no refunds after download. One round of email setup help: stashcamp@gmail.com.</li>
+<li>Checkout and delivery are handled by Payhip.</li>
+</ul></div></div></section>
+<footer><div class="wrap"><span>Stash Camp. Questions: stashcamp@gmail.com</span><span class="mono">scale 1:1 · linked · stashcamp@gmail.com</span></div></footer>
+</body></html>
