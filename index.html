@@ -21,7 +21,7 @@ header{padding:20px 0;display:flex;justify-content:space-between;align-items:cen
 .brand b{color:var(--acc)}
 nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-size:14px}
 nav a:hover{color:var(--acc)}
-.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 16px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:0;font-weight:600;color:var(--ink);margin:0 0 16px}
 .kicker .dot{color:var(--acc)}
 .hero .wrap{padding-top:34px;padding-bottom:56px;display:grid;gap:34px;grid-template-columns:1fr}
 .hero h1{font-size:clamp(32px,6.4vw,56px);line-height:1.05;margin:0 0 18px;letter-spacing:-.025em;font-weight:800}
@@ -51,7 +51,7 @@ h2 em{font-style:normal;color:var(--acc)}
 .card ul{margin:0 0 16px;padding-left:18px;color:#453f36;font-size:14px}
 .price{font-family:var(--mono);font-weight:700;font-size:15px;color:var(--acc);margin:auto 0 14px;display:inline-block;border:1px solid var(--
 acc);border-radius:999px;padding:5px 14px;align-self:flex-start;background:#fff}
-.tag{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink);margin-bottom:8px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:0;font-weight:600;color:var(--ink);margin-bottom:8px}
 .tag i{color:var(--acc);font-style:normal}
 .small{font-size:13px;color:var(--muted)}
 .small a{color:var(--acc);font-weight:600;text-decoration:none;border-bottom:1px solid var(--acc)}
@@ -62,7 +62,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 footer .mono{font-family:var(--mono);font-size:12px}
 @media(min-width:780px){.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center}.grid.g2{grid-template-columns:1fr 1fr}.grid.g4{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.grid.g4{grid-template-columns:repeat(4,1fr)}}
-@media(prefers-reduced-motion:no-preference){.card{transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s}.card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(22,19,15,.10)}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.hero .wrap>div,.kicker{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}.hero .stage{animation-delay:.12s}.card{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}.card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.16s}.card:nth-child(4){animation-delay:.24s}.btn{transition:background .18s,transform .18s}.btn:hover{transform:translateY(-1px)}.pilltag{animation:rise .6s .3s both}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s}.card:hover{box-shadow:0 10px 26px rgba(22,19,15,.10);border-color:var(--acc)}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.hero .wrap>div,.kicker{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}.hero .stage{animation-delay:.12s}.card{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}.card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.16s}.card:nth-child(4){animation-delay:.24s}.btn{transition:background .18s,transform .18s}.btn:hover{box-shadow:0 4px 12px rgba(22,19,15,.14)}.pilltag{animation:rise .6s .3s both}}
 </style></head><body>
 
 <header><div class="wrap" style="display:flex;justify-content:space-between;align-items:center;max-width:1080px;width:100%"><div class="brand">STASH<b>·</b>CAMP</div><nav><a href="#packs">Skill packs</a><a href="#templates">Templates</a><a href="#faq">FAQ</a></nav></div></header>
