@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stash Camp Services: websites for small businesses, from $80</title>
+<meta name="description" content="Simple, mobile-friendly one-page websites for small businesses, from $80. Blog setup and a done-for-you chat assistant. Free mini-audit of your current site.">
+<style>
+:root{--ink:#16130f;--paper:#f2ecdf;--card:#faf7ef;--muted:#6f675a;--acc:#a67c00;--acc-soft:#8a6800;--yel:#ffd11a;--line:#ddd3c0;--mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);
+background:var(--paper);
+background-image:linear-gradient(rgba(166,124,0,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(166,124,0,.12) 1px,transparent 1px);
+background-size:44px 44px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:800;letter-spacing:.02em}
+.brand b{color:var(--acc)}
+nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-size:14px}
+nav a:hover{color:var(--acc)}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:0;font-weight:600;color:var(--ink);margin:0 0 16px}
+.kicker .dot{color:var(--acc)}
+.hero .wrap{padding-top:34px;padding-bottom:56px;display:grid;gap:34px;grid-template-columns:1fr}
+.hero h1{font-size:clamp(32px,6.4vw,56px);line-height:1.05;margin:0 0 18px;letter-spacing:-.025em;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{color:var(--muted);margin:0 0 26px;max-width:540px;font-size:17px}
+.btn{display:inline-block;background:var(--yel);color:var(--ink);padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;border:1px solid var(--ink)}
+.btn:hover{background:#ecc200}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:8px}
+.btn.alt:hover{border-color:var(--acc);color:var(--acc)}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.line:hover{border-color:var(--acc);color:var(--acc)}
+.stage{position:relative}
+.stage video{width:100%;border-radius:14px;display:block;background:#000;border:1px solid var(--line)}
+.stage .cap{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:10px}
+.pilltag{position:absolute;top:-12px;right:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--ink)}
+.pilltag i{color:var(--acc);font-style:normal}
+.coords{position:absolute;font-family:var(--mono);font-size:11px;color:var(--acc-soft);opacity:.9;pointer-events:none}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.02em;font-weight:800}
+h2 em{font-style:normal;color:var(--acc)}
+.sub{color:var(--muted);margin:0 0 30px;max-width:660px}
+.grid{display:grid;gap:20px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;position:relative}
+.card img{width:100%;border-radius:8px;margin-bottom:16px;border:1px solid var(--line)}
+.card h3{margin:0 0 6px;font-size:20px;letter-spacing:-.01em}
+.card p{margin:0 0 12px;color:#453f36;font-size:15px}
+.card ul{margin:0 0 16px;padding-left:18px;color:#453f36;font-size:14px}
+.price{font-family:var(--mono);font-weight:700;font-size:15px;color:var(--acc);margin:auto 0 14px;display:inline-block;border:1px solid var(--
+acc);border-radius:999px;padding:5px 14px;align-self:flex-start;background:#fff}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:0;font-weight:600;color:var(--ink);margin-bottom:8px}
+.tag i{color:var(--acc);font-style:normal}
+.small{font-size:13px;color:var(--muted)}
+.small a{color:var(--acc);font-weight:600;text-decoration:none;border-bottom:1px solid var(--acc)}
+.limits{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.limits li{margin-bottom:8px}
+footer{padding:38px 0 64px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer .mono{font-family:var(--mono);font-size:12px}
+@media(min-width:780px){.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center}.grid.g2{grid-template-columns:1fr 1fr}.grid.g4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.grid.g4{grid-template-columns:repeat(4,1fr)}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s}.card:hover{box-shadow:0 10px 26px rgba(22,19,15,.10);border-color:var(--acc)}@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.hero .wrap>div,.kicker{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}.hero .stage{animation-delay:.12s}.card{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}.card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.16s}.card:nth-child(4){animation-delay:.24s}.btn{transition:background .18s,transform .18s}.btn:hover{box-shadow:0 4px 12px rgba(22,19,15,.14)}.pilltag{animation:rise .6s .3s both}}
+
+.hero2{padding:40px 0 48px}.hero2 h1{font-size:clamp(32px,6vw,52px);line-height:1.06;margin:0 0 16px;letter-spacing:-.025em;font-weight:800}
+.hero2 h1 em{font-style:normal;color:var(--acc)}.hero2 p{color:var(--muted);max-width:600px;font-size:17px;margin:0 0 24px}
+@media(min-width:760px){.grid.three{grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr)}}
+form.c{display:grid;gap:12px;max-width:520px}form.c label{font-size:14px;font-weight:600;display:grid;gap:4px}
+form.c input,form.c textarea{font:inherit;padding:11px 12px;border:1px solid var(--ink);border-radius:8px;background:#fff}
+form.c button{cursor:pointer;font:inherit;justify-self:start}
+</style>
+</head><body>
+<header class="wrap"><div class="brand">Stash <b>Camp</b></div><nav><a href="#sites">Websites</a><a href="#more">Blogs and chat</a><a href="#contact">Contact</a><a href="../">Store</a></nav></header>
+<main>
+<div class="hero2"><div class="wrap">
+<p class="kicker"><span class="dot">/</span> SERVICES FOR SMALL BUSINESSES</p>
+<h1>A clear website for your business, <em>from $80</em></h1>
+<p>One page that shows what you do, where you are and how to reach you. It works on phones. You send the details, we build it, you see it before it goes live.</p>
+<a class="btn" href="#sites">See packages</a><a class="btn alt" href="#contact">Ask for a free mini-audit</a>
+</div></div>
+<section id="sites"><div class="wrap">
+<h2>Website <em>packages</em></h2>
+<p class="sub">Fixed prices in USD. Pay by card through Stripe. Tell us what you need before you order and we confirm it fits.</p>
+<div class="grid three">
+<div class="card"><div class="tag"><i>/</i> STARTER</div><h3>Starter</h3><ul><li>1 page</li><li>Works on phones</li><li>Hours, address, contact form</li></ul><span class="price">$80</span><a class="btn" href="https://buy.stripe.com/28EaEXcwH1EDeTy7kA0Jq0p">Order Starter</a></div>
+<div class="card"><div class="tag"><i>/</i> STANDARD</div><h3>Standard</h3><ul><li>3 to 5 pages</li><li>Contact form and map link</li><li>Basic search info set up</li></ul><span class="price">$140</span><a class="btn" href="https://buy.stripe.com/dRm8wP8grcjh26M48o0Jq0q">Order Standard</a></div>
+<div class="card"><div class="tag"><i>/</i> COMPLETE</div><h3>Complete</h3><ul><li>6 or more pages</li><li>Booking request form</li><li>Everything in Standard</li></ul><span class="price">$220</span><a class="btn" href="https://buy.stripe.com/9B6aEX54f6YX9ze9sI0Jq0r">Order Complete</a></div>
+</div>
+<p class="small" style="margin-top:18px">Free hosting. A custom domain, if you want one, you buy yourself. We do not store payments or card data; Stripe handles checkout.</p>
+</div></section>
+<section id="more"><div class="wrap">
+<h2>Blogs and <em>chat assistant</em></h2>
+<div class="grid two">
+<div class="card"><div class="tag"><i>/</i> BLOG SETUP</div><h3>Blog setup, $95 / $165 / $265</h3><p>A blog set up for you on a free platform. Message us and we confirm what each level covers before you order.</p></div>
+<div class="card"><div class="tag"><i>/</i> CHAT ASSISTANT</div><h3>Chat assistant, $79 / $149 / $299</h3><p>A Telegram bot or website chat bubble that answers common questions from facts you give us. Message us and we confirm what each level covers before you order.</p></div>
+</div></div></section>
+<section><div class="wrap">
+<h2>How it <em>works</em></h2>
+<div class="grid three">
+<div class="card"><div class="tag"><i>1</i></div><h3>Tell us about your business</h3><p>Name, what you offer, how people reach you, and any text or photos you already have.</p></div>
+<div class="card"><div class="tag"><i>2</i></div><h3>We build a draft</h3><p>You get a link to look at on your phone and computer.</p></div>
+<div class="card"><div class="tag"><i>3</i></div><h3>You review, we publish</h3><p>You tell us what to change. When you are happy, it goes live.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap">
+<h2>Free <em>mini-audit</em></h2>
+<p class="sub">Send your current site link (or just your business name) and what you want. We reply with a few specific things to fix. No cost, no obligation.</p>
+<form class="c" id="cf" data-to="stashcamp@gmail.com">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Your site link or business name<input name="site"></label>
+<label>What do you need?<textarea name="msg" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send message</button>
+<p class="small">This opens your email app with the message filled in. You can also write to <a href="mailto:stashcamp@gmail.com">stashcamp@gmail.com</a>.</p>
+</form>
+<script>document.getElementById('cf').addEventListener('submit',function(e){e.preventDefault();var f=this;var b='Name: '+f.name.value+'\nSite: '+f.site.value+'\n\n'+f.msg.value;location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('Services enquiry from '+f.name.value)+'&body='+encodeURIComponent(b);});</script>
+</div></section>
+<section id="updates"><div class="wrap">
+<h2>Get an email when we add something <em>new</em></h2>
+<script async data-uid="a0e9ec7c7a" src="https://stash-camp.kit.com/a0e9ec7c7a/index.js"></script>
+</div></section>
+</main>
+<footer><div class="wrap">Stash Camp. <a href="../">Digital products store</a></div></footer>
+</body></html>
