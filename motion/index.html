@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Motion website templates and builds | Stash Camp</title>
+<meta name="description" content="Scroll-animated 3D landing pages for small businesses. Browse live templates, then get one built for your brand.">
+<style>
+:root{--bg:#0b0b0e;--fg:#f2efe6;--mut:#a8a59a;--acc:#ffb81f;--card:#16161a;--line:#26262c}
+*{box-sizing:border-box;margin:0}html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+header b{font-size:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;background:var(--acc);color:#141000;font-weight:700;text-decoration:none;border-radius:999px;transition:transform .15s}
+.btn:active{transform:scale(.97)}.btn.o{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.hero{padding:56px 0 40px;text-align:center}
+.hero h1{font-size:clamp(40px,8vw,96px);line-height:.98;letter-spacing:-.035em;max-width:14ch;margin:0 auto 18px}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{color:var(--mut);max-width:52ch;margin:0 auto 26px}
+.hero .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:36px 0 20px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--fg);font:inherit;cursor:pointer;transition:transform .15s}
+.chip:active{transform:scale(.97)}.chip[aria-pressed=true]{background:var(--acc);color:#141000;border-color:var(--acc)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.card .b{padding:18px 20px 22px}
+.card h3{font-size:22px}.card p{color:var(--mut);font-size:15px;margin:4px 0 14px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}.tags span{font-size:12px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mut)}
+.card .acts{display:flex;gap:10px;flex-wrap:wrap}
+.card[hidden]{display:none}
+h2{font-size:clamp(28px,4.5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:72px 0 20px}
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sk div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.sk h3{font-size:18px;margin-bottom:6px}.sk p{color:var(--mut);font-size:15px}
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pk div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.pk b{display:block;font-size:34px;color:var(--acc)}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:28px 0 44px;color:var(--mut);font-size:14px}
+@media(max-width:760px){.cards,.sk,.pk{grid-template-columns:1fr}.hero{padding-top:32px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="w">
+<header><b>Stash Camp</b><a class="btn" href="mailto:stashcamp@gmail.com?subject=Motion%20website">Get one built</a></header>
+<section class="hero"><h1>Websites that <em>move</em> when you scroll.</h1>
+<p>Four live scroll-animated 3D templates for small businesses. Open one, scroll it, then get yours built with your name, colors and copy.</p>
+<div class="row"><a class="btn" href="#t">Browse templates</a><a class="btn o" href="#s">What we build</a></div></section>
+<div class="chips" id="t" role="group" aria-label="Filter templates"><button class="chip" aria-pressed="true" data-f="all">All</button><button class="chip" aria-pressed="false" data-f="saas">SaaS</button><button class="chip" aria-pressed="false" data-f="hospitality">Hospitality</button><button class="chip" aria-pressed="false" data-f="realestate">Real estate</button><button class="chip" aria-pressed="false" data-f="commerce">Commerce</button></div>
+<div class="cards">
+<article class="card" data-c="saas"><img src="img/1-orbit.jpg" alt="Orbit template preview: a purple 3D knot beside a headline" loading="lazy"><div class="b"><h3>Orbit</h3><p>A 3D object that turns as you scroll. For software and apps.</p><div class="tags"><span>Landing page</span><span>Three.js</span><span>Scroll scenes</span></div><div class="acts"><a class="btn" href="orbit/">Open live</a><a class="btn o" href="mailto:stashcamp@gmail.com?subject=Orbit%20template">Get this</a></div></div></article>
+<article class="card" data-c="hospitality"><img src="img/2-ember.jpg" alt="Ember template preview: serif headline over a rotating plate" loading="lazy"><div class="b"><h3>Ember</h3><p>Warm type, a turning plate and a clip reveal. For restaurants and cafes.</p><div class="tags"><span>Landing page</span><span>CSS + JS</span><span>Light</span></div><div class="acts"><a class="btn" href="ember/">Open live</a><a class="btn o" href="mailto:stashcamp@gmail.com?subject=Ember%20template">Get this</a></div></div></article>
+<article class="card" data-c="realestate"><img src="img/3-atlas.jpg" alt="Atlas template preview: a wireframe tower on a grid" loading="lazy"><div class="b"><h3>Atlas</h3><p>A wireframe tower that rises floor by floor. For property and architecture.</p><div class="tags"><span>Landing page</span><span>Three.js</span><span>Dark</span></div><div class="acts"><a class="btn" href="atlas/">Open live</a><a class="btn o" href="mailto:stashcamp@gmail.com?subject=Atlas%20template">Get this</a></div></div></article>
+<article class="card" data-c="commerce"><img src="img/4-kiln.jpg" alt="Kiln template preview: an orange page with a 3D can" loading="lazy"><div class="b"><h3>Kiln</h3><p>A 3D product that spins with the scroll. For drinks, goods and shops.</p><div class="tags"><span>Landing page</span><span>Three.js</span><span>Bold</span></div><div class="acts"><a class="btn" href="kiln/">Open live</a><a class="btn o" href="mailto:stashcamp@gmail.com?subject=Kiln%20template">Get this</a></div></div></article>
+</div>
+<h2 id="s">Skills and services</h2>
+<div class="sk"><div><h3>Scroll-animated sites</h3><p>3D objects, parallax and reveals that react to scroll. Light enough to load fast on a phone.</p></div>
+<div><h3>Responsive by default</h3><p>Checked on phone and desktop. Large tap targets and reduced-motion support.</p></div>
+<div><h3>Free hosting</h3><p>Published on free static hosting. You keep the files and can move them anywhere.</p></div>
+<div><h3>Your brand, your copy</h3><p>We swap in your name, colors, services and contact details.</p></div>
+<div><h3>Short-form video editing</h3><p>Reels and Shorts from your raw clips. First reel free. <a style="color:var(--acc)" href="../video-editing/">See the sample</a>.</p></div>
+<div><h3>AI chat assistant</h3><p>An automated reply bot for your Instagram or site. Quote on request.</p></div></div>
+<h2>Packages</h2>
+<div class="pk"><div><b>$80</b>Starter<p style="color:var(--mut);font-size:15px">1 page, works on phones, hours, address and contact form.</p></div><div><b>$140</b>Standard<p style="color:var(--mut);font-size:15px">3 to 5 pages, contact form and map link.</p></div><div><b>$220</b>Complete<p style="color:var(--mut);font-size:15px">6 or more pages and a booking request form.</p></div></div><p style="color:var(--mut);margin-top:16px">Scroll-animated 3D scenes like the templates above are an add-on. Ask for a quote.</p>
+<p style="margin-top:20px"><a class="btn" href="../services/">See packages and order</a></p>
+<footer>Stash Camp <a style="color:var(--fg)" href="mailto:stashcamp@gmail.com">stashcamp@gmail.com</a>. Templates use fictional brands and no real businesses. 3D drawn with Three.js (MIT).</footer></div>
+<script>
+const cs=document.querySelectorAll('.chip'),cards=document.querySelectorAll('.card');
+cs.forEach(b=>b.addEventListener('click',()=>{cs.forEach(x=>x.setAttribute('aria-pressed',x===b));cards.forEach(c=>c.hidden=!(b.dataset.f==='all'||c.dataset.c===b.dataset.f))}));
+</script></body></html>
