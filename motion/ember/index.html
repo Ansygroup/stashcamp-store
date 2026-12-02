@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ember | scroll-motion restaurant landing template</title>
+<link rel="stylesheet" href="../common.css">
+<style>
+body{background:#f4ead8;color:#2a1a12;font-family:Georgia,"Times New Roman",serif}
+header{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 24px}
+header b{font-size:24px;font-style:italic}header .btn{background:#b3361b;color:#fff;font-family:system-ui,sans-serif;min-height:44px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:0 6vw}
+.plate{position:absolute;width:min(90vw,70vh);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f4ead8 0 22%,#e2c79a 23% 42%,#b3361b 43% 44%,#f4ead8 45% 60%,#d9b27a 61% 62%,#f4ead8 63%);opacity:.9;will-change:transform}
+.hero h1{position:relative;font-size:clamp(56px,14vw,200px);line-height:.9;letter-spacing:-.03em;font-weight:400}
+.hero h1 i{color:#b3361b}
+.hero p{position:relative;margin-top:20px;font:18px system-ui;color:#5b4437}
+.mq{overflow:hidden;white-space:nowrap;background:#2a1a12;color:#f4ead8;padding:22px 0;font-size:clamp(28px,5vw,56px)}
+.mq span{display:inline-block;will-change:transform}
+.menu{padding:14vh 8vw;display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+.menu h2{font-size:clamp(36px,6vw,80px);line-height:1;font-weight:400}
+.menu ul{list-style:none;padding:0;font:18px system-ui}
+.menu li{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid #2a1a1233}
+.reveal{padding:14vh 8vw;background:#b3361b;color:#f4ead8;text-align:center}
+.reveal h2{font-size:clamp(34px,7vw,96px);font-weight:400;line-height:1;clip-path:inset(0 100% 0 0);transition:clip-path 1.2s cubic-bezier(.2,.7,.2,1)}
+.reveal h2.in{clip-path:inset(0 0 0 0)}
+.reveal .btn{margin-top:32px;background:#f4ead8;color:#2a1a12;font-family:system-ui}
+footer{padding:36px 8vw 90px;font:14px system-ui;color:#5b4437}
+@media(max-width:700px){.menu{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.reveal h2{clip-path:none;transition:none}}
+</style></head><body>
+<header><b>Ember</b><a class="btn" href="mailto:stashcamp@gmail.com?subject=Ember%20template">Get this template</a></header>
+<section class="hero"><div class="plate" id="pl"></div><div><h1>Slow food,<br><i>fast scroll.</i></h1><p>Sample restaurant landing page. Fictional venue, replace everything.</p></div></section>
+<div class="mq"><span id="mq">Wood fire &nbsp;·&nbsp; Fresh bread &nbsp;·&nbsp; Seasonal plates &nbsp;·&nbsp; Wood fire &nbsp;·&nbsp; Fresh bread &nbsp;·&nbsp; Seasonal plates &nbsp;·&nbsp; Wood fire &nbsp;·&nbsp; Fresh bread &nbsp;·&nbsp; Seasonal plates</span></div>
+<section class="menu"><h2 class="rv">Tonight's<br>menu.</h2><ul class="rv"><li><span>Sample dish one</span><span>00</span></li><li><span>Sample dish two</span><span>00</span></li><li><span>Sample dish three</span><span>00</span></li><li><span>Sample dish four</span><span>00</span></li></ul></section>
+<section class="reveal"><h2 id="rh">Book a table, or a website like this.</h2><a class="btn" href="mailto:stashcamp@gmail.com?subject=Ember%20template">Request a quote</a></section>
+<footer>Template demo by Stash Camp. Fictional restaurant, no real business. Prices shown as 00 on purpose.</footer>
+<a class="back" href="../">All templates</a>
+<script>
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,pl=document.getElementById('pl'),mq=document.getElementById('mq');
+function f(){const y=scrollY;if(!rm){pl.style.transform='rotate('+(y*.15)+'deg) scale('+(1+Math.min(y/1500,.5))+')';mq.style.transform='translateX('+(-y*.6%1800)+'px)'}requestAnimationFrame(f)}f();
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.3});document.querySelectorAll('.rv,#rh').forEach(x=>io.observe(x));
+</script></body></html>
