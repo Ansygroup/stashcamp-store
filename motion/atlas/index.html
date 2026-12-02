@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas | 3D real estate and architecture landing template</title>
+<link rel="stylesheet" href="../common.css">
+<style>
+body{background:#0c1417;color:#e6f0ee}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+header{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 24px}
+header b{letter-spacing:.2em}header .btn{background:#3be0c0;color:#062;min-height:44px}
+section{position:relative;z-index:2;min-height:100vh;display:flex;align-items:flex-end;padding:0 8vw 12vh}
+.t{max-width:520px}
+h1{font-size:clamp(46px,10vw,130px);line-height:.92;letter-spacing:-.04em;font-weight:800}
+h1 em{font-style:normal;color:#3be0c0}
+h2{font-size:clamp(30px,5vw,60px);line-height:1;margin-bottom:14px}
+p{color:#9db5b0;font-size:18px;margin-bottom:22px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:640px}.g b{font-size:40px;display:block;color:#3be0c0}.g span{font-size:14px;color:#9db5b0}
+.r{justify-content:flex-end;text-align:right}.btn.p{background:#3be0c0;color:#062}
+footer{position:relative;z-index:2;padding:30px 8vw 90px;color:#7a918c;font-size:14px}
+@media(max-width:700px){section{padding:0 24px 10vh}.r{text-align:left}}
+</style></head><body><canvas id="c"></canvas>
+<header><b>ATLAS</b><a class="btn" href="mailto:stashcamp@gmail.com?subject=Atlas%20template">Get this template</a></header>
+<section><div class="t rv"><h1>Build <em>up</em>.<br>Scroll in.</h1><p>Sample real estate and architecture landing page. A wireframe tower that rises and turns with your scroll.</p></div></section>
+<section class="r"><div class="t rv"><h2>Every floor, one story.</h2><p>Use each scene for a project, a floor plan or a listing. Fictional example content.</p></div></section>
+<section><div class="t rv"><h2>Facts at a glance.</h2><div class="g"><div><b>24</b><span>sample floors</span></div><div><b>3</b><span>unit types</span></div><div><b>0</b><span>real listings</span></div></div></div></section>
+<section class="r"><div class="t rv"><h2>Want this for your listings?</h2><p>We adapt the model, colors and copy to your business and publish it free.</p><a class="btn p" href="mailto:stashcamp@gmail.com?subject=Atlas%20template">Request a quote</a></div></section>
+<footer>Template demo by Stash Camp. Fictional development, no real project.</footer>
+<a class="back" href="../">All templates</a>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const r=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
+const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,200);
+const grp=new THREE.Group();s.add(grp);const mat=new THREE.LineBasicMaterial({color:0x3be0c0}),dim=new THREE.LineBasicMaterial({color:0x2a6f64});
+const floors=[];for(let i=0;i<24;i++){const w=3-Math.sin(i/24*Math.PI)*-.8+ (i>16?-(i-16)*.12:0),h=.5;const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,w),new THREE.MeshBasicMaterial({visible:false}));const e=new THREE.LineSegments(new THREE.EdgesGeometry(b.geometry),i%3?dim:mat);e.position.y=i*h*1.15;grp.add(e);floors.push(e)}
+const grid=new THREE.GridHelper(30,30,0x2a6f64,0x16322e);grid.position.y=-.3;s.add(grid);
+function rs(){r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}addEventListener('resize',rs);rs();
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let t=0;
+function f(){const p=scrollY/Math.max(1,document.body.scrollHeight-innerHeight);t+=rm?0:.003;
+const n=Math.max(8,Math.floor(8+p*1.6*24));floors.forEach((e,i)=>e.visible=i<Math.min(24,n));
+grp.rotation.y=p*Math.PI*2+t;const wide=innerWidth>700;grp.position.x=wide?(p<.5?3.5:-3.5):0;grp.position.y=wide?-3:-.5;grp.scale.setScalar(wide?1:.8);
+cam.position.set(0,2+p*6,16-p*2);cam.lookAt(0,wide?1.5:3,0);r.render(s,cam);requestAnimationFrame(f)}f();
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.2});document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+</script></body></html>
