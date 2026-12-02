@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kiln | 3D product landing template</title>
+<link rel="stylesheet" href="../common.css">
+<style>
+body{background:#ff5a1f;color:#1a0b05}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+header{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:18px 24px}
+header b{font-size:24px;font-weight:900}header .btn{background:#1a0b05;color:#fff;min-height:44px}
+section{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;padding:0 8vw}
+.t{max-width:520px}.r{justify-content:flex-end;text-align:right}
+h1{font-size:clamp(60px,15vw,200px);line-height:.85;letter-spacing:-.05em;font-weight:900}
+h2{font-size:clamp(36px,6vw,80px);line-height:.95;letter-spacing:-.03em;margin-bottom:14px;font-weight:900}
+p{font-size:20px;margin-bottom:22px;max-width:44ch}.r p{margin-left:auto}
+.btn.p{background:#1a0b05;color:#fff}
+footer{position:relative;z-index:2;padding:30px 8vw 90px;font-size:14px}
+@media(max-width:700px){section{padding:0 24px}.r{text-align:left}.r p{margin-left:0}}
+</style></head><body><canvas id="c"></canvas>
+<header><b>KILN</b><a class="btn" href="mailto:stashcamp@gmail.com?subject=Kiln%20template">Get this template</a></header>
+<section><div class="t rv"><h1>Turn it around.</h1><p>Sample product landing page. A 3D can that spins with the scroll, drawn live in the browser.</p></div></section>
+<section class="r"><div class="t rv"><h2>Show every side.</h2><p>Swap the label for your product. Shoppers see the front, back and details without clicking.</p></div></section>
+<section><div class="t rv"><h2>Sell it right here.</h2><p>Add a buy button linked to your own checkout. We set that up for you.</p></div></section>
+<section class="r"><div class="t rv"><h2>Want one for your product?</h2><p>Fictional brand shown. We build yours and publish it free.</p><a class="btn p" href="mailto:stashcamp@gmail.com?subject=Kiln%20template">Request a quote</a></div></section>
+<footer>Template demo by Stash Camp. Fictional product, no real brand.</footer>
+<a class="back" href="../">All templates</a>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const r=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
+const s=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,100);cam.position.set(0,0,9);
+const c=document.createElement('canvas');c.width=1024;c.height=512;const x=c.getContext('2d');x.fillStyle='#fff3e0';x.fillRect(0,0,1024,512);x.fillStyle='#1a0b05';x.fillRect(0,0,1024,70);x.fillRect(0,442,1024,70);
+x.fillStyle='#ff5a1f';x.font='900 150px system-ui';x.textAlign='center';x.fillText('KILN',256,300);x.fillStyle='#1a0b05';x.font='700 44px system-ui';x.fillText('SAMPLE',768,260);x.fillText('330 ML',768,320);
+const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;
+const can=new THREE.Mesh(new THREE.CylinderGeometry(1.2,1.2,3.6,64),[new THREE.MeshStandardMaterial({map:tex,metalness:.3,roughness:.4}),new THREE.MeshStandardMaterial({color:0xd8d8d8,metalness:.9,roughness:.25}),new THREE.MeshStandardMaterial({color:0xd8d8d8,metalness:.9,roughness:.25})]);s.add(can);
+s.add(new THREE.AmbientLight(0xffffff,.9));const l=new THREE.DirectionalLight(0xffffff,2.5);l.position.set(3,4,5);s.add(l);
+function rs(){r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()}addEventListener('resize',rs);rs();
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let t=0;
+function f(){const p=scrollY/Math.max(1,document.body.scrollHeight-innerHeight);t+=rm?0:.004;
+can.rotation.y=p*Math.PI*4+t;can.rotation.z=Math.sin(p*Math.PI*2)*.35;const wide=innerWidth>700;can.position.x=wide?Math.cos(p*Math.PI*3)*2.6:0;can.position.y=wide?0:1.9;can.scale.setScalar(wide?1:.5);
+r.render(s,cam);requestAnimationFrame(f)}f();
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.2});document.querySelectorAll('.rv').forEach(x=>io.observe(x));
+</script></body></html>
