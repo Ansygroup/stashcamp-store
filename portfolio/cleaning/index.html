@@ -28,9 +28,9 @@ footer{background:var(--ink);color:#a9c0c8;padding:28px 0;font-size:14px}
 @media(max-width:820px){.hero .w,.three,.rv{grid-template-columns:1fr}.panel{columns:1}.bar{display:block}header .btn{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<div class="demo">Sample site made by Ansy Group for a made-up business. Prices, hours and the phone number are placeholders.</div>
-<header><div class="w"><div class="logo">Brightwell</div><a class="btn" href="tel:+441615550184">Call 0161 555 0184</a></div></header>
-<div class="hero"><div class="w"><div><h1>Know your price in <em>10 seconds</em>.</h1><p>Home cleaning in Manchester. Pick your home size, see an estimate, then book by phone or message. No obligation.</p><div class="ticks"><span>✓ Supplies included</span><span>✓ Re-clean if you are not happy</span><span>✓ Mon-Sat 8am-6pm</span></div></div>
+<div class="demo">Sample site made by Ansy Group for a made-up business. Prices and hours are placeholders.</div>
+<header><div class="w"><div class="logo">Brightwell</div><a class="btn" href="#book">Book online</a></div></header>
+<div class="hero"><div class="w"><div><h1>Know your price in <em>10 seconds</em>.</h1><p>Home cleaning in Manchester. Pick your home size, see an estimate, then book online. No obligation.</p><div class="ticks"><span>✓ Supplies included</span><span>✓ Re-clean if you are not happy</span><span>✓ Mon-Sat 8am-6pm</span></div></div>
 <div class="calc"><h2>Instant estimate</h2>
 <div class="row"><label>Bedrooms<select id="bd"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><label>Bathrooms<select id="bt"><option>1</option><option selected>2</option><option>3</option></select></label></div>
 <div class="row"><label>Type<select id="ty"><option value="1">Regular clean</option><option value="1.6">Deep clean</option><option value="1.9">Move-out clean</option></select></label><label>How often<select id="fq"><option value="1">One-off</option><option value="0.85">Fortnightly (save 15%)</option><option value="0.8">Weekly (save 20%)</option></select></label></div>
@@ -44,7 +44,7 @@ footer{background:var(--ink);color:#a9c0c8;padding:28px 0;font-size:14px}
 <section id="book" style="background:var(--mint)"><div class="w"><h2 class="s">Book or ask a question</h2><p class="sub">Send your details. We reply to confirm a date.</p>
 <form class="c" id="f" data-to="stashcamp@gmail.com"><label>Name<input name="n" required autocomplete="name"></label><label>Phone<input name="p" type="tel" autocomplete="tel"></label><label>Anything we should know?<textarea name="m" rows="3"></textarea></label><input type="hidden" name="est"><button class="btn" type="submit">Send booking request</button><small style="color:#4f6c77">This opens your email app with the message filled in.</small></form></div></section>
 <footer><div class="w">Brightwell Home Cleaning, Manchester. Sample site prepared by Ansy Group. Made-up business.</div></footer>
-<div class="bar"><a href="tel:+441615550184">Call 0161 555 0184</a></div>
+<div class="bar"><a href="#book">Book online</a></div>
 <script>
 var base={1:{1:55,2:70,3:85,4:100},2:{1:65,2:80,3:95,4:110},3:{1:75,2:90,3:105,4:120}};
 function calc(){var b=+bd.value,t=+bt.value,p=Math.round(base[t][b]*+ty.value*+fq.value);pr.textContent='£'+p;return p}
