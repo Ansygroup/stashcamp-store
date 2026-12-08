@@ -30,7 +30,7 @@ footer{background:var(--navy2);color:#9fb0bf;padding:30px 0;font:14px "Segoe UI"
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 <div class="demo">Sample site made by Ansy Group for a made-up business. Fees, names and the phone number are placeholders. Not legal advice.</div>
-<header><div class="w"><div class="logo">HARROW <span>&</span> VALE</div><a class="btn l" href="tel:+12125550163">(212) 555-0163</a></div></header>
+<header><div class="w"><div class="logo">HARROW <span>&</span> VALE</div><a class="btn l" href="#book">Book online</a></div></header>
 <div class="hero"><div class="w"><div><h1>Clear legal help, with the price agreed first.</h1><p>A small practice for families and local businesses. Fixed fees for common matters, plain answers, and a free 15-minute first call.</p><div class="cta"><a class="btn" href="#book">Book a free 15-minute call</a><a class="btn l" href="#fees">See fixed fees</a></div></div>
 <div class="card"><h3>What the first call covers</h3><p>No cost, no obligation.</p><ul><li><b>1.</b> You describe the situation in your words</li><li><b>2.</b> We tell you if we can help, and how</li><li><b>3.</b> You get a fee in writing before any work</li></ul></div></div></div>
 <section><div class="w"><h2>How we can help</h2><p class="sub">Three areas, so the work stays focused.</p><div class="areas">
@@ -53,5 +53,5 @@ footer{background:var(--navy2);color:#9fb0bf;padding:30px 0;font:14px "Segoe UI"
 <section id="book" class="form"><div class="w"><h2>Book your free call</h2><p class="sub">Tell us a little. We reply by email to arrange a time. Please do not send confidential details here.</p>
 <form id="f" data-to="stashcamp@gmail.com"><label>Name<input name="n" required autocomplete="name"></label><label>Phone or email<input name="p" required></label><label>Topic<select name="t"><option>Will or estate</option><option>Business</option><option>Property</option><option>Something else</option></select></label><label>Best time for a call<input name="m" placeholder="e.g. weekdays after 4 pm"></label><button class="btn" type="submit">Request my free call</button></form></div></section>
 <footer><div class="w">Harrow & Vale Legal, New York. Sample site prepared by Ansy Group. Made-up practice. General information only, not legal advice.</div></footer>
-<div class="bar"><a href="tel:+12125550163">Call (212) 555-0163</a></div>
+<div class="bar"><a href="#book">Book online</a></div>
 <script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=this;location.href='mailto:'+f.dataset.to+'?subject='+encodeURIComponent('Call request from '+f.n.value)+'&body='+encodeURIComponent('Name: '+f.n.value+'\nContact: '+f.p.value+'\nTopic: '+f.t.value+'\nBest time: '+f.m.value)});</script></body></html>
