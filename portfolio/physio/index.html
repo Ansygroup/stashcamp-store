@@ -31,8 +31,8 @@ footer{background:var(--teal2);color:#a9c4c2;padding:30px 0;font:14px "Segoe UI"
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <div class="demo">Sample site made by Ansy Group for a made-up business. Fees, hours, slots and the phone number are placeholders.</div>
-<header><div class="w"><div class="logo">Oakmere Physio</div><a class="btn l" href="tel:+14165550127">(416) 555-0127</a></div></header>
-<div class="hero"><div class="w"><div><h1>Pain that has a <i>plan</i>.</h1><p>One-to-one physiotherapy in Toronto. At your first visit we find the cause, explain it plainly, and agree what happens next.</p><a class="btn" href="#book">Book a first assessment</a> <a class="btn l" href="tel:+14165550127">Call (416) 555-0127</a></div>
+<header><div class="w"><div class="logo">Oakmere Physio</div><a class="btn l" href="#book">Book online</a></div></header>
+<div class="hero"><div class="w"><div><h1>Pain that has a <i>plan</i>.</h1><p>One-to-one physiotherapy in Toronto. At your first visit we find the cause, explain it plainly, and agree what happens next.</p><a class="btn" href="#book">Book a first assessment</a> <a class="btn l" href="#book">Book online</a></div>
 <div class="book" id="book"><h3>Pick a time</h3><p class="s">Sample slots. Choose one and send your request.</p>
 <div class="days" id="sl"></div>
 <form id="f" data-to="stashcamp@gmail.com"><label>Name<input name="n" required autocomplete="name"></label><label>Phone or email<input name="p" required></label><label>What is bothering you?<textarea name="m" rows="2"></textarea></label><button class="btn" type="submit">Request this time</button><small style="color:#5e6e70">This opens your email app with the message filled in.</small></form></div></div></div>
@@ -46,7 +46,7 @@ footer{background:var(--teal2);color:#a9c4c2;padding:30px 0;font:14px "Segoe UI"
 <section><div class="w"><h2>Fees</h2><p class="sub">Sample fees. Check with your insurer about cover.</p><div class="fees"><div class="fee"><h3>First assessment</h3><div class="pr">$110</div><p>60 minutes. Assessment, treatment and your written plan.</p></div><div class="fee"><h3>Follow-up visit</h3><div class="pr">$85</div><p>45 minutes. Treatment and exercise progression.</p></div></div></div></section>
 <section><div class="w"><h2>Patient feedback</h2><p class="sub">Real patient comments, with permission, appear here once the clinic has them.</p><div class="rv">Comment slot. Registration number and professional body details also sit on this page once the clinic provides them.</div></div></section>
 <footer><div class="w">Oakmere Physio Studio, Toronto. Sample site prepared by Ansy Group. Made-up business.</div></footer>
-<div class="bar"><a href="tel:+14165550127">Call (416) 555-0127</a></div>
+<div class="bar"><a href="#book">Book online</a></div>
 <script>
 var S=['Tue 9:00','Tue 14:30','Wed 11:15','Thu 8:30','Thu 16:00','Fri 10:00'],sel='';var box=document.getElementById('sl');
 S.forEach(function(t){var b=document.createElement('button');b.type='button';b.className='slot';b.textContent=t;b.setAttribute('aria-pressed','false');b.onclick=function(){sel=t;box.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})};box.appendChild(b)});
